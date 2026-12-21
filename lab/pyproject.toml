@@ -1,0 +1,14 @@
+[project]
+name = "gpr-lab"
+version = "0.1.0"
+description = "Mathematical lab of GPR-2077: verification oracle of the Rust core"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+jax = ["jax>=0.4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

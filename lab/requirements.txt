@@ -1,0 +1,5 @@
+# Dependencies of the mathematical lab.
+# JAX is not used yet (phase 2) and only installs cleanly on Linux/WSL:
+# it is deliberately absent from this file for now.
+numpy>=2.0
+pytest>=8.0

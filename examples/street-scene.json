@@ -1,0 +1,157 @@
+{
+  "id": "example-street",
+  "contract_version": "1.0",
+  "frame": {
+    "epsg_horizontal": 2154,
+    "epsg_vertical": 5720,
+    "horizontal_label": "RGF93 v1 / Lambert-93",
+    "vertical_label": "NGF-IGN69",
+    "local_origin": {
+      "x": 652143.21,
+      "y": 6862456.78,
+      "z": 34.56
+    },
+    "local_rotation_rad": 0.37
+  },
+  "inspected_surface": {
+    "nature": "Soil",
+    "normal": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -1.0
+    },
+    "origin": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    }
+  },
+  "extent": {
+    "minimum": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -4.0
+    },
+    "maximum": {
+      "x": 20.0,
+      "y": 6.0,
+      "z": 0.0
+    }
+  },
+  "background": {
+    "layers": [
+      {
+        "name": "asphalt",
+        "thickness_m": 0.08,
+        "latents": {
+          "porosity": 0.05,
+          "water_saturation": 0.0,
+          "salinity_g_per_liter": 0.0,
+          "material": "asphalt",
+          "temperature_c": null
+        }
+      },
+      {
+        "name": "gravel",
+        "thickness_m": 0.3,
+        "latents": {
+          "porosity": 0.18,
+          "water_saturation": 0.2,
+          "salinity_g_per_liter": 0.0,
+          "material": "gravel",
+          "temperature_c": null
+        }
+      },
+      {
+        "name": "fill",
+        "thickness_m": 3.62,
+        "latents": {
+          "porosity": 0.3,
+          "water_saturation": 0.5,
+          "salinity_g_per_liter": 0.0,
+          "material": "urban_fill",
+          "temperature_c": null
+        }
+      }
+    ],
+    "random_field": null
+  },
+  "objects": [
+    {
+      "id": "pit-01",
+      "object_type": "Pit",
+      "geometry": {
+        "Box": {
+          "half_x_m": 1.0,
+          "half_y_m": 0.3,
+          "half_z_m": 0.25
+        }
+      },
+      "center": {
+        "x": 8.0,
+        "y": 3.0,
+        "z": -1.6
+      },
+      "rotation_rad": 0.0,
+      "latents": {
+        "porosity": 0.4,
+        "water_saturation": 0.45,
+        "salinity_g_per_liter": 0.0,
+        "material": "urban_fill",
+        "temperature_c": null
+      },
+      "prior_confidence": 0.5
+    },
+    {
+      "id": "aep-12",
+      "object_type": "Utility",
+      "geometry": {
+        "Polyline": {
+          "points": [
+            {
+              "x": 0.0,
+              "y": 1.5,
+              "z": -0.9
+            },
+            {
+              "x": 20.0,
+              "y": 1.5,
+              "z": -0.9
+            }
+          ],
+          "radius_m": 0.1
+        }
+      },
+      "center": {
+        "x": 10.0,
+        "y": 1.5,
+        "z": -0.9
+      },
+      "rotation_rad": 0.0,
+      "latents": {
+        "porosity": 0.0,
+        "water_saturation": 0.0,
+        "salinity_g_per_liter": 0.0,
+        "material": "cast_iron",
+        "temperature_c": null
+      },
+      "prior_confidence": 0.5
+    }
+  ],
+  "residual_field": null,
+  "traceability": {
+    "core_version": "0.1.0",
+    "contract_version": "1.0",
+    "seeds": [
+      2077
+    ],
+    "origin": "Simulation",
+    "level": "V0Hypothesis",
+    "checked_perimeter": "scene built in the kernel, no measurement",
+    "timestamp": "1970-01-01T00:00:00Z",
+    "data_outputs": [],
+    "warnings": [
+      "virtual scene: no real measurement, no identified site"
+    ]
+  }
+}

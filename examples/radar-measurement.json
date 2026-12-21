@@ -1,0 +1,170 @@
+{
+  "id": "example-profile-400mhz",
+  "contract_version": "1.0",
+  "sensor": {
+    "physics": "RadarReflection",
+    "brand": "",
+    "model": "",
+    "center_frequency_hz": 400000000.0,
+    "characteristic_energy_j": 0.0
+  },
+  "frame": {
+    "epsg_horizontal": 2154,
+    "epsg_vertical": 5720,
+    "horizontal_label": "RGF93 v1 / Lambert-93",
+    "vertical_label": "NGF-IGN69",
+    "local_origin": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_rotation_rad": 0.0
+  },
+  "transmitter_poses": [
+    {
+      "position": {
+        "x": 0.0,
+        "y": 3.0,
+        "z": 0.0
+      },
+      "azimuth_rad": 0.0,
+      "site_rad": 0.0,
+      "instant_s": 0.0,
+      "position_uncertainty_m": 0.0
+    },
+    {
+      "position": {
+        "x": 0.5,
+        "y": 3.0,
+        "z": 0.0
+      },
+      "azimuth_rad": 0.0,
+      "site_rad": 0.0,
+      "instant_s": 0.0,
+      "position_uncertainty_m": 0.0
+    },
+    {
+      "position": {
+        "x": 1.0,
+        "y": 3.0,
+        "z": 0.0
+      },
+      "azimuth_rad": 0.0,
+      "site_rad": 0.0,
+      "instant_s": 0.0,
+      "position_uncertainty_m": 0.0
+    }
+  ],
+  "receiver_poses": [
+    {
+      "position": {
+        "x": 0.2,
+        "y": 3.0,
+        "z": 0.0
+      },
+      "azimuth_rad": 0.0,
+      "site_rad": 0.0,
+      "instant_s": 0.0,
+      "position_uncertainty_m": 0.0
+    },
+    {
+      "position": {
+        "x": 0.7,
+        "y": 3.0,
+        "z": 0.0
+      },
+      "azimuth_rad": 0.0,
+      "site_rad": 0.0,
+      "instant_s": 0.0,
+      "position_uncertainty_m": 0.0
+    },
+    {
+      "position": {
+        "x": 1.2,
+        "y": 3.0,
+        "z": 0.0
+      },
+      "azimuth_rad": 0.0,
+      "site_rad": 0.0,
+      "instant_s": 0.0,
+      "position_uncertainty_m": 0.0
+    }
+  ],
+  "axis": {
+    "quantity": "Time",
+    "values": [
+      0.0,
+      1e-10,
+      2e-10,
+      3e-10,
+      4e-10,
+      5e-10,
+      6e-10,
+      7.000000000000001e-10
+    ]
+  },
+  "data": {
+    "shape": [
+      3,
+      8
+    ],
+    "unit": "V",
+    "values": [
+      0.005554498269121153,
+      0.06766764161830635,
+      0.3032653298563167,
+      0.5,
+      0.3032653298563167,
+      0.06766764161830635,
+      0.005554498269121153,
+      0.00016773131395125593,
+      0.0010937455590914425,
+      0.02196846681170371,
+      0.16232623367917487,
+      0.4412484512922977,
+      0.4412484512922977,
+      0.16232623367917487,
+      0.02196846681170371,
+      0.0010937455590914425,
+      0.00016773131395125593,
+      0.005554498269121153,
+      0.06766764161830635,
+      0.3032653298563167,
+      0.5,
+      0.3032653298563167,
+      0.06766764161830635,
+      0.005554498269121153
+    ],
+    "origin": "Simulation"
+  },
+  "noise": {
+    "law": "Student",
+    "std_dev": 0.01,
+    "degrees_of_freedom": 4.0,
+    "systematic_variance": 0.0,
+    "correlation_length_m": 0.0,
+    "outlier_share": 0.0,
+    "outlier_factor": 0.0,
+    "counting_factor": 0.0,
+    "overdispersion": 0.0
+  },
+  "calibration": {
+    "gain": 1.0,
+    "t0_s": 0.0,
+    "antenna_spacing_m": 0.0,
+    "source_wavelet": ""
+  },
+  "traceability": {
+    "core_version": "0.1.0",
+    "contract_version": "1.0",
+    "seeds": [],
+    "origin": "Simulation",
+    "level": "V0Hypothesis",
+    "checked_perimeter": "measurement built in the kernel",
+    "timestamp": "1970-01-01T00:00:00Z",
+    "data_outputs": [],
+    "warnings": [
+      "made-up data: simulation, not a measurement"
+    ]
+  }
+}

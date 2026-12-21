@@ -1,0 +1,32 @@
+[country]
+code = "GB"
+label = "United Kingdom (example)"
+
+[frames]
+epsg_horizontal = 27700
+epsg_vertical = 5701
+horizontal_label = "OSGB36 / British National Grid"
+vertical_label = "Ordnance Datum Newlyn"
+
+[input_units]
+length = "m"
+radar_time = "ns"
+frequency = "MHz"
+density = "g/cm3"
+depth_positive_towards = "down"
+
+[utilities]
+one_call_service = "LSBUD (Linesearch beforeUdig)"
+one_call_service_url = "https://www.linesearchbeforeudig.co.uk"
+class_a_uncertainty_m = 0.50
+class_b_uncertainty_m = 2.00
+class_c_uncertainty_m = 5.00
+note = "example values: to be checked with the local operators"
+
+[archaeology]
+service = "Local planning authority archaeologist"
+framework = "development-led archaeology"
+min_level_for_report = "V2"
+
+[common_soils]
+example = ["urban_fill", "clay", "limestone"]

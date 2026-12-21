@@ -1,0 +1,337 @@
+{
+  "archie": [
+    {
+      "comment": "F = 1/0.3^2 = 11.11; sigma = sigma_water/F",
+      "conductivity": 0.00045,
+      "exponent_m": 2.0,
+      "exponent_n": 2.0,
+      "factor_a": 1.0,
+      "name": "archie_by_hand",
+      "porosity": 0.3,
+      "salinity": 0.0,
+      "saturation": 1.0,
+      "solid_conductivity": 0.0,
+      "water_conductivity": 0.005
+    },
+    {
+      "comment": "Sw^n = 0.25: the conductivity must be divided by 4",
+      "conductivity": 0.0001125,
+      "exponent_m": 2.0,
+      "exponent_n": 2.0,
+      "factor_a": 1.0,
+      "name": "archie_half_saturation",
+      "porosity": 0.3,
+      "salinity": 0.0,
+      "saturation": 0.5,
+      "solid_conductivity": 0.0,
+      "water_conductivity": 0.005
+    },
+    {
+      "comment": "sand, fresh groundwater",
+      "conductivity": 0.0038360697684202472,
+      "exponent_m": 1.4,
+      "exponent_n": 2.0,
+      "factor_a": 1.0,
+      "name": "sand_fresh_water",
+      "porosity": 0.35,
+      "salinity": 0.3,
+      "saturation": 0.57,
+      "solid_conductivity": 0.0001,
+      "water_conductivity": 0.049999999999999996
+    },
+    {
+      "comment": "clay in seawater: beyond radar budget case (v1.5, \u00a7 1.3)",
+      "conductivity": 1.145685802530283,
+      "exponent_m": 2.2,
+      "exponent_n": 2.0,
+      "factor_a": 1.0,
+      "name": "saline_clay",
+      "porosity": 0.5,
+      "salinity": 35.0,
+      "saturation": 1.0,
+      "solid_conductivity": 0.002,
+      "water_conductivity": 5.255
+    }
+  ],
+  "constants": {
+    "air_density": 1.2,
+    "air_permittivity": 1.0,
+    "conductivity_per_gram_per_liter": 0.15,
+    "pure_water_conductivity": 0.005,
+    "water_density": 998.2,
+    "water_permittivity": 80.1
+  },
+  "crim": [
+    {
+      "comment": "phi = 0: the matrix must be recovered exactly",
+      "name": "pure_solid_sand",
+      "permittivity": 4.7,
+      "porosity": 0.0,
+      "saturation": 0.0,
+      "solid_permittivity": 4.7,
+      "speed_m_per_s": 138283949.2183444
+    },
+    {
+      "comment": "phi = 1, Sw = 1: water must be recovered exactly",
+      "name": "pure_water",
+      "permittivity": 80.10000000000001,
+      "porosity": 1.0,
+      "saturation": 1.0,
+      "solid_permittivity": 4.7,
+      "speed_m_per_s": 33496886.745546475
+    },
+    {
+      "comment": "phi = 1, Sw = 0: air must be recovered exactly",
+      "name": "pure_air",
+      "permittivity": 1.0,
+      "porosity": 1.0,
+      "saturation": 0.0,
+      "solid_permittivity": 4.7,
+      "speed_m_per_s": 299792458.0
+    },
+    {
+      "comment": "dry fill sand",
+      "name": "dry_sand",
+      "permittivity": 3.094666494184886,
+      "porosity": 0.35,
+      "saturation": 0.0,
+      "solid_permittivity": 4.7,
+      "speed_m_per_s": 170417337.7496536
+    },
+    {
+      "comment": "wet sand, theta ~ 0.20",
+      "name": "wet_sand",
+      "permittivity": 11.19011922253379,
+      "porosity": 0.35,
+      "saturation": 0.57,
+      "solid_permittivity": 4.7,
+      "speed_m_per_s": 89619671.17571604
+    },
+    {
+      "comment": "wet clay, theta = 0.35",
+      "name": "wet_clay",
+      "permittivity": 19.847515559946824,
+      "porosity": 0.5,
+      "saturation": 0.7,
+      "solid_permittivity": 5.5,
+      "speed_m_per_s": 67292649.39973296
+    },
+    {
+      "comment": "urban fill, theta = 0.15",
+      "name": "urban_fill",
+      "permittivity": 9.349692170509508,
+      "porosity": 0.3,
+      "saturation": 0.5,
+      "solid_permittivity": 5.0,
+      "speed_m_per_s": 98044231.49886568
+    },
+    {
+      "comment": "slightly damp roadway concrete",
+      "name": "concrete",
+      "permittivity": 6.562542290192572,
+      "porosity": 0.12,
+      "saturation": 0.3,
+      "solid_permittivity": 6.0,
+      "speed_m_per_s": 117026615.58063768
+    }
+  ],
+  "density": [
+    {
+      "comment": "0.6 x 2650 + 0.4 x 998.2 = 1989.28 kg/m3",
+      "density": 1989.28,
+      "name": "saturated_sand",
+      "porosity": 0.4,
+      "saturation": 1.0,
+      "solid_density": 2650.0
+    },
+    {
+      "comment": "dry sand: ~1590 kg/m3, usual order of magnitude",
+      "density": 1590.48,
+      "name": "dry_sand",
+      "porosity": 0.4,
+      "saturation": 0.0,
+      "solid_density": 2650.0
+    },
+    {
+      "comment": "must fall close to 1.8 g/cm3, the earth of the v1.5 calculations",
+      "density": 1875.075,
+      "name": "earth_1800",
+      "porosity": 0.25,
+      "saturation": 0.3,
+      "solid_density": 2400.0
+    },
+    {
+      "comment": "must fall close to 2300 kg/m3 (NIST concrete ordinary)",
+      "density": 2236.036,
+      "name": "nist_concrete",
+      "porosity": 0.12,
+      "saturation": 0.3,
+      "solid_density": 2500.0
+    }
+  ],
+  "produced_by": "lab/generate_references.py",
+  "rng": [
+    {
+      "first_integers": [
+        "11091344671253066420",
+        "13793997310169335082",
+        "1900383378846508768",
+        "7684712102626143532",
+        "13521403990117723737",
+        "18442103541295991498",
+        "7788427924976520344",
+        "9881088229871127103"
+      ],
+      "next_floats": [
+        0.8555171516848772,
+        0.9188580127069649,
+        0.11429746440648769,
+        0.06723189101342542
+      ],
+      "seed": 0
+    },
+    {
+      "first_integers": [
+        "12966619160104079557",
+        "9600361134598540522",
+        "10590380919521690900",
+        "7218738570589545383",
+        "12860671823995680371",
+        "2648436617965840162",
+        "1310552918490157286",
+        "7031611932980406429"
+      ],
+      "next_floats": [
+        0.8671524847686004,
+        0.5517098634105853,
+        0.9325724420709283,
+        0.9572181668844163
+      ],
+      "seed": 1
+    },
+    {
+      "first_integers": [
+        "1546998764402558742",
+        "6990951692964543102",
+        "12544586762248559009",
+        "17057574109182124193",
+        "18295552978065317476",
+        "14199186830065750584",
+        "13267978908934200754",
+        "15679888225317814407"
+      ],
+      "next_floats": [
+        0.7613743810057634,
+        0.5833493097373993,
+        0.6824528696125193,
+        0.29067776176424165
+      ],
+      "seed": 42
+    },
+    {
+      "first_integers": [
+        "3886056794608567609",
+        "16718313736173978619",
+        "7794779020092229057",
+        "18002424349297533280",
+        "7391161235703228655",
+        "17428785337271090992",
+        "14852761345516012790",
+        "18337754743655246009"
+      ],
+      "next_floats": [
+        0.22291636876754284,
+        0.8774728885897966,
+        0.40212068021773784,
+        0.29280486823604557
+      ],
+      "seed": 2077
+    },
+    {
+      "first_integers": [
+        "10328197420357168392",
+        "14156678507024973869",
+        "9357971779955476126",
+        "13791585006304312367",
+        "10463432026814718762",
+        "13498236496097551653",
+        "6831296623176769502",
+        "14161350843019729634"
+      ],
+      "next_floats": [
+        0.6265758787535428,
+        0.6142769807465255,
+        0.25706642717838957,
+        0.0438725105264276
+      ],
+      "seed": 18446744073709551615
+    }
+  ],
+  "topp": [
+    {
+      "crim_permittivity": 5.940712166738196,
+      "porosity": 0.45,
+      "relative_gap": 0.11180584409226432,
+      "saturation": 0.22222222222222224,
+      "solid_permittivity": 4.7,
+      "topp_permittivity": 5.3433,
+      "water_content": 0.1
+    },
+    {
+      "crim_permittivity": 8.036378131225906,
+      "porosity": 0.45,
+      "relative_gap": 0.07854379700091522,
+      "saturation": 0.3333333333333333,
+      "solid_permittivity": 4.7,
+      "topp_permittivity": 7.451137499999999,
+      "water_content": 0.15
+    },
+    {
+      "crim_permittivity": 10.448045492372561,
+      "porosity": 0.45,
+      "relative_gap": 0.03278295563368001,
+      "saturation": 0.4444444444444445,
+      "solid_permittivity": 4.7,
+      "topp_permittivity": 10.1164,
+      "water_content": 0.2
+    },
+    {
+      "crim_permittivity": 13.175714250178155,
+      "porosity": 0.45,
+      "relative_gap": 0.007969563055690543,
+      "saturation": 0.5555555555555556,
+      "solid_permittivity": 4.7,
+      "topp_permittivity": 13.2815625,
+      "water_content": 0.25
+    },
+    {
+      "crim_permittivity": 16.219384404642696,
+      "porosity": 0.45,
+      "relative_gap": 0.03965371721153307,
+      "saturation": 0.6666666666666666,
+      "solid_permittivity": 4.7,
+      "topp_permittivity": 16.8891,
+      "water_content": 0.3
+    },
+    {
+      "crim_permittivity": 19.579055955766165,
+      "porosity": 0.45,
+      "relative_gap": 0.062372546219891356,
+      "saturation": 0.7777777777777777,
+      "solid_permittivity": 4.7,
+      "topp_permittivity": 20.8814875,
+      "water_content": 0.35
+    },
+    {
+      "crim_permittivity": 23.254728903548592,
+      "porosity": 0.45,
+      "relative_gap": 0.07723723856210846,
+      "saturation": 0.888888888888889,
+      "solid_permittivity": 4.7,
+      "topp_permittivity": 25.2012,
+      "water_content": 0.4
+    }
+  ],
+  "version": "1.0",
+  "warning": "Values COMPUTED by the Python lab, not measurements. Verification level V1: physical consistency and agreement between the two implementations."
+}

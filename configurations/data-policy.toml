@@ -1,0 +1,18 @@
+[policy]
+level = "summaries"
+
+log = "outputs/data-log.jsonl"
+log_mandatory = true
+
+stop_if_inconsistent = true
+
+[per_site]
+
+[agent]
+allowed = true
+model = "claude-opus-5"
+max_iterations = 12
+max_call_budget = 200
+
+[offline]
+manual_mode_available = true

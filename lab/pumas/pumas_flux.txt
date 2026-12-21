@@ -1,0 +1,22 @@
+# PUMAS commit 529976ef, StandardRock 2.65 g/cm3, vertical GCCLY spectrum, 200000 draws per point, seed 2077
+# mass_g_per_cm2 mode flux_m2_s_sr std_dev
+0.0 csda 8.813860e+01 2.948e-01
+25.0 csda 8.486475e+01 2.906e-01
+50.0 csda 8.358107e+01 2.857e-01
+100.0 csda 8.073774e+01 2.753e-01
+200.0 csda 7.371387e+01 2.532e-01
+400.0 csda 6.448766e+01 2.191e-01
+800.0 csda 4.937329e+01 1.662e-01
+1600.0 csda 3.097476e+01 1.029e-01
+2500.0 csda 1.997262e+01 6.616e-02
+6900.0 csda 4.919266e+00 1.621e-02
+0.0 straggled 8.804637e+01 2.948e-01
+25.0 straggled 8.494060e+01 2.908e-01
+50.0 straggled 8.342958e+01 2.861e-01
+100.0 straggled 8.015720e+01 2.755e-01
+200.0 straggled 7.447133e+01 2.555e-01
+400.0 straggled 6.477939e+01 2.216e-01
+800.0 straggled 4.901792e+01 1.680e-01
+1600.0 straggled 3.072100e+01 1.053e-01
+2500.0 straggled 1.983149e+01 6.813e-02
+6900.0 straggled 4.874967e+00 1.696e-02

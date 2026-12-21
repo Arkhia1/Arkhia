@@ -1,0 +1,163 @@
+[setting]
+version = "1.0"
+archie_with_defaults = 1.0
+archie_m_default = 2.0
+archie_n_default = 2.0
+
+[materials.air]
+label = "Air"
+solid_permittivity = 1.0
+solid_density = 1.2
+solid_conductivity = 0.0
+typical_porosity = 0.0
+source = "exact value by definition; density at 20 degrees Celsius, 1013 hPa"
+
+[materials.water]
+label = "Fresh water (20 degrees Celsius)"
+solid_permittivity = 80.1
+solid_density = 998.2
+solid_conductivity = 0.005
+typical_porosity = 0.0
+source = "[C] CRC Handbook; conductivity of a slightly mineralized groundwater"
+
+[materials.sand]
+label = "Silica sand"
+solid_permittivity = 4.7
+solid_density = 2650.0
+solid_conductivity = 1.0e-4
+typical_porosity = 0.35
+archie_m = 1.4
+source = "[D] quartz 4.5 to 4.7; [A] unconsolidated sand m = 1.3 to 1.5"
+
+[materials.silt]
+label = "Silt"
+solid_permittivity = 5.0
+solid_density = 2650.0
+solid_conductivity = 5.0e-4
+typical_porosity = 0.45
+archie_m = 1.8
+source = "[D] silty soils; silicate matrix"
+
+[materials.clay]
+label = "Clay"
+solid_permittivity = 5.5
+solid_density = 2700.0
+solid_conductivity = 2.0e-3
+typical_porosity = 0.50
+archie_m = 2.2
+source = "[D] clay minerals 5 to 7; high surface conduction"
+
+[materials.topsoil]
+label = "Topsoil"
+solid_permittivity = 4.5
+solid_density = 2400.0
+solid_conductivity = 1.0e-3
+typical_porosity = 0.50
+source = "[D] mineral and organic mixture; in-place bulk density ~1400 kg/m3"
+
+[materials.urban_fill]
+label = "Heterogeneous urban fill"
+solid_permittivity = 5.0
+solid_density = 2600.0
+solid_conductivity = 1.5e-3
+typical_porosity = 0.30
+archie_m = 1.9
+source = "[D] fills; dispersion documented in note v1.4, § 1.2"
+
+[materials.gravel]
+label = "Road gravel (crushed aggregate)"
+solid_permittivity = 6.0
+solid_density = 2650.0
+solid_conductivity = 1.0e-4
+typical_porosity = 0.18
+source = "[D] aggregates; in-place density 2200 kg/m3 (calc-tools)"
+
+[materials.asphalt]
+label = "Bituminous asphalt"
+solid_permittivity = 5.0
+solid_density = 2350.0
+solid_conductivity = 1.0e-5
+typical_porosity = 0.05
+source = "[D] asphalt 4 to 6; density 2350 kg/m3 (calc-tools)"
+
+[materials.concrete]
+label = "Ordinary concrete"
+solid_permittivity = 6.0
+solid_density = 2300.0
+solid_conductivity = 5.0e-3
+typical_porosity = 0.12
+source = "[N] NIST \"Concrete, Ordinary\"; [D] permittivity 4 to 8 depending on moisture"
+
+[materials.brick]
+label = "Fired clay brick"
+solid_permittivity = 4.0
+solid_density = 1800.0
+solid_conductivity = 1.0e-3
+typical_porosity = 0.25
+source = "[D] dry brick 3.5 to 4.5; density 1600 to 2000 kg/m3"
+
+[materials.building_limestone]
+label = "Building limestone"
+solid_permittivity = 7.0
+solid_density = 2200.0
+solid_conductivity = 5.0e-4
+typical_porosity = 0.20
+source = "[D] dressed limestone 6 to 8; density 1800 to 2600 kg/m3"
+
+[materials.limestone]
+label = "Massive limestone (host rock)"
+solid_permittivity = 7.5
+solid_density = 2700.0
+solid_conductivity = 2.0e-4
+typical_porosity = 0.05
+source = "[D] compact limestone"
+
+[materials.lime_mortar]
+label = "Lime mortar"
+solid_permittivity = 5.0
+solid_density = 1700.0
+solid_conductivity = 2.0e-3
+typical_porosity = 0.30
+source = "[D] mortars; lime more porous and more conductive than cement"
+
+[materials.wood]
+label = "Wood (coffin, formwork)"
+solid_permittivity = 2.5
+solid_density = 600.0
+solid_conductivity = 1.0e-5
+typical_porosity = 0.0
+source = "[D] dry wood 2 to 3; density 450 (softwood) to 750 (oak) kg/m3"
+
+[materials.bone]
+label = "Bone (compact, dry)"
+solid_permittivity = 8.0
+solid_density = 1900.0
+solid_conductivity = 1.0e-3
+typical_porosity = 0.10
+source = "[D] mineralized tissue; cortical bone density 1.9 g/cm3"
+
+[materials.pvc]
+label = "PVC (pipe)"
+solid_permittivity = 3.0
+solid_density = 1400.0
+solid_conductivity = 1.0e-14
+typical_porosity = 0.0
+source = "[D] rigid PVC 2.8 to 3.2; insulator"
+
+[materials.cast_iron]
+label = "Cast iron (pipe, plate)"
+solid_permittivity = 1.0
+solid_density = 7200.0
+solid_conductivity = 1.0e7
+typical_porosity = 0.0
+conductor = true
+source = "usual metal values; treated as a perfect reflector"
+
+[materials.steel]
+label = "Steel (rebar, pipe)"
+solid_permittivity = 1.0
+solid_density = 7850.0
+solid_conductivity = 1.4e6
+typical_porosity = 0.0
+conductor = true
+source = "usual metal values; treated as a perfect reflector"

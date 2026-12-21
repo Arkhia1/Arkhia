@@ -1,0 +1,9 @@
+#title: GPR-2077 phase 9, 3D radar: background only
+#domain: 1.0 1.0 0.8
+#dx_dy_dz: 0.01 0.01 0.01
+#time_window: 20e-9
+#material: 10.206 1.6701e-3 1 0 fill
+#waveform: ricker 1 400e6 wave
+#hertzian_dipole: x 0.48 0.50 0.55 wave
+#rx: 0.52 0.50 0.55
+#box: 0 0 0 1.0 1.0 0.5 fill n
