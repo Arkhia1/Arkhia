@@ -33,7 +33,8 @@ Check: (stable Rust, Python 3.12 or later)
 
 Run: 
 
-``cargo run --release --manifest-path kernel/Cargo.toml --bin gpr2077 -- help
+```
+cargo run --release --manifest-path kernel/Cargo.toml --bin gpr2077 -- help
 ```
 
 
