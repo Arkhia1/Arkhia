@@ -1,0 +1,13 @@
+[package]
+name = "scenes"
+description = "Virtual scene generator: reproducible streets and walls, with their truth."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+base = { path = "../base" }
+physics = { path = "../physics" }
+serde = { workspace = true }
+serde_json = { workspace = true }

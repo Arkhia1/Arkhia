@@ -1,0 +1,13 @@
+[package]
+name = "inference"
+description = "Tomographic reconstruction and Bayesian fusion (RJMCMC, HMC, evidence)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+base = { path = "../base" }
+physics = { path = "../physics" }
+scenes = { path = "../scenes" }
+serde = { workspace = true }

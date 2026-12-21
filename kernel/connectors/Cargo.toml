@@ -1,0 +1,9 @@
+[package]
+name = "connectors"
+description = "One adapter per existing software or hardware, always towards the common contract."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]

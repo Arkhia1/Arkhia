@@ -1,0 +1,13 @@
+[package]
+name = "base"
+description = "Common contract types, SI units, frames, formats, traceability, reproducible randomness."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+toml = "0.8"

@@ -1,0 +1,13 @@
+[package]
+name = "decision"
+description = "Decision report and choice of the next measurement (information gain / cost)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+base = { path = "../base" }
+scenes = { path = "../scenes" }
+inference = { path = "../inference" }
+serde = { workspace = true }

@@ -1,0 +1,9 @@
+[package]
+name = "agent"
+description = "Pipeline orchestration: tools, decision loop, log."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]

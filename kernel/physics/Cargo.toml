@@ -1,0 +1,10 @@
+[package]
+name = "physics"
+description = "Simulators: radar (reflection and transmission), muons, X-rays."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+base = { path = "../base" }

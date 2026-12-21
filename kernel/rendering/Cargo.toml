@@ -1,0 +1,9 @@
+[package]
+name = "rendering"
+description = "3D \"X-ray\" view of the reconstructed volume, with its uncertainty."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]

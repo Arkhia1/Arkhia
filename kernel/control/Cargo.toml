@@ -1,0 +1,14 @@
+[package]
+name = "control"
+description = "Predictive checks, calibration, \"too good\" alarm, levels V0 to V3, veto right."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+base = { path = "../base" }
+physics = { path = "../physics" }
+scenes = { path = "../scenes" }
+inference = { path = "../inference" }
+serde = { workspace = true }

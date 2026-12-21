@@ -1,0 +1,33 @@
+[workspace]
+resolver = "2"
+members = [
+    "base",
+    "physics",
+    "scenes",
+    "inference",
+    "control",
+    "decision",
+    "agent",
+    "connectors",
+    "rendering",
+    "tools",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+publish = false
+license = "Unlicense"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+thiserror = "2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+
+[profile.test]
+opt-level = 2

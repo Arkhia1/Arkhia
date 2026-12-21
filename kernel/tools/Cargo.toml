@@ -1,0 +1,20 @@
+[package]
+name = "tools"
+description = "Core functions exposed as tools, and command line."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+base = { path = "../base" }
+physics = { path = "../physics" }
+scenes = { path = "../scenes" }
+inference = { path = "../inference" }
+control = { path = "../control" }
+decision = { path = "../decision" }
+serde_json = { workspace = true }
+
+[[bin]]
+name = "gpr2077"
+path = "src/main.rs"
