@@ -18,6 +18,7 @@ Supervision is handled by an AI through an API.
 
 The intended output is a 3D representation of the subsurface showing graves or other archaeological features, along with the uncertainty associated with their locations.
 
+
 ![](media/Graves-founding.jpg)
 
 
@@ -26,7 +27,7 @@ The system has been tested only on simulated streets. No results have yet been o
 
 Check: (stable Rust, Python 3.12 or later)
 
-``./scripts/check.sh 
+```./scripts/check.sh 
 ```
 
 Run: 
