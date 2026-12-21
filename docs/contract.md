@@ -1,6 +1,4 @@
-# GPR-2077 — common contract (specification, phase 1)
-
-Contract version: **1.0** — 19/10/2026.
+# Arkhia (specification, phase 1)
 
 The common contract is the "Docker image" of the project: **six standard objects** that
 every module can read and write. A new sensor is a module (simulator + likelihood), a new
