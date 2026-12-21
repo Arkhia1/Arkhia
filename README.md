@@ -27,7 +27,8 @@ The system has been tested only on simulated streets. No results have yet been o
 
 Check: (stable Rust, Python 3.12 or later)
 
-```./scripts/check.sh 
+``
+./scripts/check.sh 
 ```
 
 Run: 
